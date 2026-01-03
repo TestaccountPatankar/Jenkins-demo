@@ -1,2 +1,3 @@
 #!/bin/bash
-echo "Hello Students! Jenkins CI/CD Demo Successfully Running."
+echo "Hello from Jenkins Pipeline!"
+echo "Build executed on: $(date)"
